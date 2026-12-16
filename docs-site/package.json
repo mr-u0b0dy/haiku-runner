@@ -18,6 +18,13 @@
   },
   "overrides": {
     "@unhead/vue": "^2.1.12",
-    "unhead": "^2.1.12"
+    "unhead": "^2.1.12",
+    "css-what": "^8.1.0",
+    "vue-i18n": "^11.4.14",
+    "@intlify/core-base": "^11.4.14",
+    "@intlify/message-compiler": "^11.4.14",
+    "@intlify/shared": "^11.4.14",
+    "@intlify/devtools-types": "^11.4.14",
+    "@intlify/core": "^11.4.14"
   }
 }
