@@ -4,6 +4,10 @@ on:
   push:
   pull_request:
 
+# The build only reads the repository.
+permissions:
+  contents: read
+
 jobs:
   zephyr-build:
     runs-on: ubuntu-latest
